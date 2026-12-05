@@ -1,4 +1,4 @@
-# CMPM 118 (AIEA Lab): onboarding Tasks 2–6
+# CMPM 118 (AIEA Lab): onboarding Tasks 2–7
 
 Colby Okazaki · Fall 2026 · topic: **Symbolic + Logic + Human-centered** (NeuroSymbolic AI: LLMs and Logic)
 
@@ -9,6 +9,7 @@ Colby Okazaki · Fall 2026 · topic: **Symbolic + Logic + Human-centered** (Neur
 | 4. Build your own KB | [`task4_kb/`](task4_kb/) | `courses.pl` (26 facts, 5 rules) and `queries.py`, which runs 9 queries in `swipl` and through janus and checks they match |
 | 5. Logic-LM | [`task5_logic_lm/`](task5_logic_lm/) | Reimplementation of Logic-LM with SWI-Prolog and a local LLM (Ollama), evaluated on the Task 4 KB and PrOntoQA, plus a run of the authors' own solver |
 | 6. Other logics: Datalog | [`task6_other_logics/`](task6_other_logics/) | `datalog.py` (a semi-naive Datalog engine with stratified negation), examples, tests, and a one-page tutorial |
+| 7. Logical inference | [`task7_backward_chaining/`](task7_backward_chaining/) | `bc.py`, a backward chainer for first-order Horn clauses (unification, negation as failure, proof trees), checked against SWI-Prolog on the Task 4 KB, plus a one-page tutorial |
 | Write-ups and slides | [`deliverables/`](deliverables/) | Write-ups, research diary, Datalog tutorial and the Task 5 and Task 6 slide decks, as PDFs |
 
 ## Setup (macOS)
@@ -35,6 +36,9 @@ cd task5_logic_lm
 
 # Task 6
 cd task6_other_logics && ../.venv/bin/python test_datalog.py && ../.venv/bin/python datalog.py examples/graph.dl
+
+# Task 7
+cd task7_backward_chaining && ../.venv/bin/python test_bc.py && ../.venv/bin/python bc.py examples/courses.pl
 
 # Slides and PDFs
 cd deliverables && ../.venv/bin/python make_slides.py && ./make_pdfs.sh
